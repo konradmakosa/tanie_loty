@@ -42,21 +42,21 @@
   <url><loc>https://polataj.se/loty/warszawa-poznan/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-turyn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-rzym-fco/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/warszawa-paryz-bva/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-krakow/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-shannon/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/warszawa-kiszyniow/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-oslo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-madryt/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-bukareszt-bbu/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-malaga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/warszawa-paryz-bva/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-alicante/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/warszawa-ateny/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-dublin/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/warszawa-kiszyniow/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-edynburg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-wroclaw/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-dubrownik/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-larnaka/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/warszawa-ateny/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-gdansk/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-bazylea/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-palma/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -96,7 +96,6 @@
   <url><loc>https://polataj.se/loty/warszawa-berlin/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-lublana/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-baku/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/warszawa-ryga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-hamburg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-belgrad/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/warszawa-erewan/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -177,16 +176,17 @@
   <url><loc>https://polataj.se/loty/krakow-barcelona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-bari/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-sofia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-bristol/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-charleroi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-neapol/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-pescara/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-tirana/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-birmingham/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-bristol/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-neapol/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-stavanger/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-szczecin/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-copenhagen/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-bolonia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-rzym-cia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-manchester/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-londyn-stn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-liverpool/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -194,9 +194,9 @@
   <url><loc>https://polataj.se/loty/krakow-shannon/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-londyn-ltn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-malta/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-piza/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-paryz-bva/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-cagliari/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-rzym-cia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-katania/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-palermo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-rzym-fco/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -207,20 +207,18 @@
   <url><loc>https://polataj.se/loty/krakow-dublin/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-walencja/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-pafos/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-bournemouth/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-marsylia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-ryga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-bournemouth/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-porto/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-east-midlands/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-wilno/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-tuluza/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-rabat/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-malaga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-piza/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-saloniki/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-zadar/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-ankona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-edynburg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-madryt/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-rimini/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-podgorica/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -229,6 +227,7 @@
   <url><loc>https://polataj.se/loty/krakow-chania/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-warszawa/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-londyn-lgw/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-edynburg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-marrakesz/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-turyn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-eindhoven/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -239,12 +238,12 @@
   <url><loc>https://polataj.se/loty/krakow-olbia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-paryz-cdg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-sewilla/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-tallinn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-agadir/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-faro/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-palma/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-tanger/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-lizbona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-tanger/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-tallinn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-paryz-ory/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-stambul-ist/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-amsterdam/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -260,9 +259,9 @@
   <url><loc>https://polataj.se/loty/krakow-kutaisi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-teneryfa/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-gran-canaria/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-stambul-saw/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-ankara/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-antalya/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/krakow-stambul-saw/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-kair-spx/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-tbilisi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-marsa-alam/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -275,25 +274,23 @@
   <url><loc>https://polataj.se/loty/krakow-nowy-jork/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-szardza/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-taszkient/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-toronto/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-nowe-delhi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-kolombo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-hajdarabad/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-chicago/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-bangkok/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-male/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/krakow-boston/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-coimbatore/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-pukhet/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-pointe-a-pitre/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/krakow-calgary/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-poprad/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-sztokholm-arn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/gdansk-oslo-trf/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-wilno/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-goteborg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-billund/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/gdansk-oslo-osl/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/gdansk-oslo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/gdansk-sandefjord/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-aarhus/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-mediolan/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-tallinn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -328,8 +325,8 @@
   <url><loc>https://polataj.se/loty/gdansk-malta/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-rzym/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-dublin/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/gdansk-alicante/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-barcelona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/gdansk-alicante/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-podgorica/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-zadar/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-warszawa/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -365,20 +362,19 @@
   <url><loc>https://polataj.se/loty/gdansk-bangkok/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-seul/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-pukhet/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/gdansk-tokio/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-szanghaj/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/gdansk-los-a-ngeles/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-mediolan/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-sandefjord/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-sztokholm/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-tirana/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/poznan-paryz/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-copenhagen/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-birmingham/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-bristol/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-liverpool/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-manchester/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-londyn-stn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/poznan-paryz/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-londyn-ltn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-bari/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-palermo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -407,6 +403,7 @@
   <url><loc>https://polataj.se/loty/poznan-podgorica/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-kutaisi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-chania/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/poznan-cagliari/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-amsterdam/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-antalya/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-stambul-saw/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -415,7 +412,6 @@
   <url><loc>https://polataj.se/loty/poznan-stambul-ist/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-taszkient/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-nowy-jork/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/poznan-tokio/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/poznan-seul/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-sandefjord/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-bergamo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -426,6 +422,7 @@
   <url><loc>https://polataj.se/loty/wroclaw-turyn/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-wenecja/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-gdansk/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-paryz/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-kiszyniow/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-lamezia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-marsylia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -440,22 +437,21 @@
   <url><loc>https://polataj.se/loty/wroclaw-leeds/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-neapol/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-newcastle/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-paryz/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-shannon/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-bournemouth/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-sewilla/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-palermo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-sewilla/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-edynburg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-pafos/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-warszawa/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-edynburg/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-barcelona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-malta/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-walencja/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-pescara/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-glasgow/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-dublin/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-rzym/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-porto/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-glasgow/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-madryt/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-alicante/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-dubrovnik/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -463,17 +459,17 @@
   <url><loc>https://polataj.se/loty/wroclaw-zadar/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-bari/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-bilbao/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-rimini/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-brindisi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-rimini/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-ateny/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-girona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-malaga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-girona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-palma/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-larnaka/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/wroclaw-korfu/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-dortmund/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-birmingham/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-burgas/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/wroclaw-korfu/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-chania/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-agadir/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/wroclaw-lizbona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
@@ -523,14 +519,14 @@
   <url><loc>https://polataj.se/loty/katowice-bari/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-lamezia/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-alghero/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/katowice-malaga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-dortmund/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-oslo/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/katowice-malaga/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-barcelona/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-aarhus/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://polataj.se/loty/katowice-reggio-calabria/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-trapani/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-larnaka/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://polataj.se/loty/katowice-reggio-calabria/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-kutaisi/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-porto/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://polataj.se/loty/katowice-billund/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
