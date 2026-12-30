@@ -188384,3 +188384,727 @@
 {"ts": "2026-12-30T12:16:43+00:00", "origin": "KTW", "dest": "EVN", "price": 437.0, "source": "aviasales", "trip": "oneway"}
 {"ts": "2026-12-30T12:16:43+00:00", "origin": "KTW", "dest": "TLV", "price": 448.0, "source": "aviasales", "trip": "oneway"}
 {"ts": "2026-12-30T12:16:43+00:00", "origin": "KTW", "dest": "NQZ", "price": 1111.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "AGP", "price": 333.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "AHO", "price": 221.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "ARN", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "ATH", "price": 248.55, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BCN", "price": 220.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BDS", "price": 261.25, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BGY", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BHX", "price": 154.79, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BRS", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BTS", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BUD", "price": 136.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BVA", "price": 190.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CFU", "price": 266.62, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CHQ", "price": 292.25, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CIA", "price": 141.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CPH", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CRL", "price": 211.98, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CTA", "price": 296.83, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "DBV", "price": 206.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "DUB", "price": 212.46, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "EDI", "price": 207.86, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "EIN", "price": 318.68, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "FAO", "price": 353.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "GLA", "price": 263.65, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "HEL", "price": 212.42, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "LIS", "price": 385.08, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MAD", "price": 216.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MAN", "price": 152.05, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MLA", "price": 171.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MXP", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "OPO", "price": 360.55, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "PFO", "price": 177.0, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "PMI", "price": 295.16, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "PMO", "price": 150.44, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "RHO", "price": 345.22, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "RMI", "price": 265.54, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SKG", "price": 247.05, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SNN", "price": 172.58, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SOF", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "STN", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SUF", "price": 257.81, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TIA", "price": 140.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TSF", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "VLC", "price": 248.84, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "ZAG", "price": 146.01, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "AGP", "price": 181.43, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ALC", "price": 265.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BLQ", "price": 149.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BRI", "price": 196.93, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "CRL", "price": 162.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "CTA", "price": 165.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LBA", "price": 165.4, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LPL", "price": 160.96, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "NAP", "price": 163.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "OPO", "price": 363.04, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "PFO", "price": 194.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "PSA", "price": 165.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SVQ", "price": 279.63, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TIA", "price": 139.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TRN", "price": 191.71, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "VCE", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "VIE", "price": 241.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BBU", "price": 282.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "FCO", "price": 179.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "CPH", "price": 167.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MXP", "price": 130.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BUD", "price": 140.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "NYO", "price": 145.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BGY", "price": 118.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BSL", "price": 204.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TRF", "price": 191.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SOF", "price": 220.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MLA", "price": 259.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LTN", "price": 265.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BIO", "price": 298.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "RMO", "price": 204.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "NCE", "price": 335.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "VLC", "price": 337.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ORY", "price": 238.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MAD", "price": 373.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BCN", "price": 253.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "KUT", "price": 257.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "GOT", "price": 513.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "OSL", "price": 610.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LIS", "price": 670.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "AMS", "price": 680.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "DUS", "price": 803.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ZRH", "price": 716.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BEG", "price": 837.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "EVN", "price": 486.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BER", "price": 701.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "HEL", "price": 435.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "GYD", "price": 542.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "RMO", "price": 902.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TBS", "price": 930.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "IST", "price": 567.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LJU", "price": 1043.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TLV", "price": 494.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "RDO", "dest": "LCA", "price": 253.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BTS", "price": 149.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "RAK", "price": 324.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SZZ", "price": 346.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "OTP", "price": 641.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "FRA", "price": 881.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "STR", "price": 955.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ZAG", "price": 1021.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "CAI", "price": 991.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MUC", "price": 1141.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "VRN", "price": 168.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SPU", "price": 192.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TLL", "price": 217.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LCA", "price": 249.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "AGA", "price": 334.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "PRG", "price": 635.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "HAM", "price": 877.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "VNO", "price": 1034.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BGO", "price": 314.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "DTM", "price": 394.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TGD", "price": 716.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ARN", "price": 1081.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "RAK", "price": 447.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SSH", "price": 466.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SSH", "price": 478.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "KUT", "price": 485.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "AYT", "price": 530.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SAW", "price": 560.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TFS", "price": 572.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "EVN", "price": 626.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "HRG", "price": 628.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "HRG", "price": 631.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "GYD", "price": 649.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "RMF", "price": 713.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CMN", "price": 750.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TFS", "price": 754.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SAW", "price": 848.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "CMN", "price": 916.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ADB", "price": 919.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "FUE", "price": 937.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CAI", "price": 969.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TBS", "price": 1137.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TUN", "price": 1162.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TLV", "price": 1182.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BEY", "price": 1588.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "NQZ", "price": 1666.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BUS", "price": 1752.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "DLM", "price": 1798.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BEY", "price": 1842.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TAS", "price": 1905.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "JFK", "price": 1992.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ALA", "price": 1995.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "EWR", "price": 2046.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ORD", "price": 2108.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SHJ", "price": 2166.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "GOX", "price": 2257.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "YYZ", "price": 2311.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "DXB", "price": 2343.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "YYZ", "price": 2346.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MIA", "price": 2413.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SEZ", "price": 2416.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MNL", "price": 2609.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ICN", "price": 2621.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LAX", "price": 2623.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "YYC", "price": 2634.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "CMB", "price": 2678.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SIN", "price": 2681.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "COK", "price": 2754.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "HKG", "price": 2768.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BKK", "price": 2775.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "GMP", "price": 2792.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TPE", "price": 2810.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "HAN", "price": 2850.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "PEK", "price": 2852.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "KUL", "price": 2859.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "HKT", "price": 2925.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SGN", "price": 2964.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "PKX", "price": 3009.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "JNB", "price": 3079.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "ISB", "price": 3146.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "KIX", "price": 3154.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "PVG", "price": 3165.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "DMK", "price": 3198.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "MLE", "price": 3228.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MEX", "price": 3400.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "SFO", "price": 3455.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BGI", "price": 3491.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "ARN", "price": 56.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TIA", "price": 56.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "VCE", "price": 64.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BGY", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BHX", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BRS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BTS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "BUD", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CPH", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MAN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "MXP", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "SOF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "STN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TSF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "EDI", "price": 66.4, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "IEG", "price": 67.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BGY", "price": 67.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BLQ", "price": 68.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "LBA", "price": 70.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "TRF", "price": 72.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "NYO", "price": 72.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "BUD", "price": 75.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "CIA", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "PMO", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "TIA", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WMI", "dest": "ZAG", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "IST", "price": 326.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "AYT", "price": 470.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "EVN", "price": 607.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:01:48+00:00", "origin": "WAW", "dest": "GYD", "price": 614.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ABZ", "price": 199.03, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "AGA", "price": 382.43, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "AGP", "price": 213.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ALC", "price": 281.93, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "AOI", "price": 252.27, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ARN", "price": 136.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BBU", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BCN", "price": 170.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BFS", "price": 274.03, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BGY", "price": 140.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BHX", "price": 157.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BLQ", "price": 172.58, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BOH", "price": 223.81, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BRI", "price": 182.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BRS", "price": 202.56, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BUD", "price": 124.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BVA", "price": 201.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CAG", "price": 221.28, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CDT", "price": 327.68, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CFU", "price": 282.97, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CHQ", "price": 310.02, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CIA", "price": 203.56, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CPH", "price": 166.77, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CRL", "price": 235.84, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CTA", "price": 190.28, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "DBV", "price": 163.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "DUB", "price": 263.64, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "EDI", "price": 277.91, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "EIN", "price": 327.53, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "EMA", "price": 236.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "FAO", "price": 296.62, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "FMM", "price": 135.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GDN", "price": 143.91, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GLA", "price": 260.09, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GOT", "price": 141.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GRO", "price": 258.23, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LBA", "price": 230.8, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LDE", "price": 367.56, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LPL", "price": 225.57, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LTN", "price": 178.68, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MAD", "price": 323.1, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MAN", "price": 154.79, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MLA", "price": 202.11, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MRS", "price": 285.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MXP", "price": 134.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "NAP", "price": 199.14, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "NCL", "price": 154.79, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "OLB", "price": 275.48, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "OPO", "price": 340.63, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PEG", "price": 224.99, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PFO", "price": 186.48, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PMI", "price": 282.31, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PMO", "price": 186.65, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PRG", "price": 150.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PSA", "price": 260.06, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PSR", "price": 190.86, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RBA", "price": 343.46, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RHO", "price": 358.69, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RIX", "price": 196.44, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RMI", "price": 212.52, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SKG", "price": 243.41, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SNN", "price": 198.34, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SOF", "price": 192.87, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "STN", "price": 193.73, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SUF", "price": 163.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SVQ", "price": 353.93, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SZZ", "price": 155.01, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TGD", "price": 247.96, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TIA", "price": 172.58, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TLS", "price": 249.44, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TNG", "price": 358.6, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TRF", "price": 133.05, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TRN", "price": 296.68, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TRS", "price": 131.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VCE", "price": 130.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VIE", "price": 135.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VLC", "price": 203.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ZAD", "price": 212.52, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BSL", "price": 132.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "WAW", "price": 296.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VRN", "price": 146.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "FCO", "price": 183.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VNO", "price": 206.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BIO", "price": 199.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LCA", "price": 269.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "OSL", "price": 348.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RAK", "price": 384.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BEG", "price": 647.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ORY", "price": 654.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "IST", "price": 592.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "AMS", "price": 833.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MUC", "price": 765.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "HEL", "price": 1176.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LGW", "price": 192.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CDG", "price": 342.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SVG", "price": 684.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "FRA", "price": 902.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GOA", "price": 306.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TLV", "price": 451.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "AYT", "price": 472.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "FUE", "price": 537.37, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LPA", "price": 558.96, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SSH", "price": 608.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "KUT", "price": 617.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RMF", "price": 635.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TFS", "price": 664.01, "source": "ryanair"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GYD", "price": 696.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ESB", "price": 754.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SAW", "price": 764.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TBS", "price": 986.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SID", "price": 1054.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CAI", "price": 1057.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GZP", "price": 1394.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "NQZ", "price": 1551.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "IGD", "price": 1657.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BUS", "price": 1774.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "JFK", "price": 2072.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "EWR", "price": 2132.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "DXB", "price": 2192.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MIA", "price": 2394.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TAS", "price": 2503.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CMB", "price": 2612.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ORD", "price": 2754.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PKX", "price": 2864.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "HYD", "price": 2877.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ICN", "price": 3015.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "HKT", "price": 3352.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PMO", "price": 55.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GOT", "price": 56.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TRF", "price": 56.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VCE", "price": 58.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VIE", "price": 60.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BBU", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BUD", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LPL", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "NCL", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SOF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TRS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "GDN", "price": 66.4, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "LTN", "price": 66.4, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "ARN", "price": 67.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MXP", "price": 67.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RIX", "price": 68.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CPH", "price": 68.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "FMM", "price": 70.79, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SNN", "price": 70.79, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BVA", "price": 72.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BCN", "price": 73.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "VLC", "price": 74.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BGY", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BHX", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BRS", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "DBV", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "MAN", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "PRG", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SUF", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "TIA", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "BGO", "price": 113.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "RAK", "price": 122.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "CDG", "price": 124.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "EVN", "price": 270.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "IST", "price": 346.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:05:38+00:00", "origin": "KRK", "dest": "SAW", "price": 431.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AAR", "price": 121.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AGA", "price": 328.42, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AGP", "price": 220.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "ALC", "price": 219.29, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "ARN", "price": 104.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BCN", "price": 235.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BGY", "price": 129.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BRS", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BTS", "price": 194.27, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BUD", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BVA", "price": 297.68, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "CFU", "price": 307.07, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "CPH", "price": 130.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "CTA", "price": 163.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "DUB", "price": 265.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "EDI", "price": 224.01, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "EMA", "price": 252.99, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "FCO", "price": 199.14, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "GOT", "price": 96.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "HAM", "price": 127.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "KRK", "price": 132.8, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LBA", "price": 150.01, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LPL", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LUZ", "price": 169.78, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MAD", "price": 209.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MAN", "price": 152.09, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MLA", "price": 185.9, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MXP", "price": 118.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "NAP", "price": 163.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "NCL", "price": 160.97, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "NYO", "price": 208.58, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "OPO", "price": 283.26, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "OTP", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PFO", "price": 185.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PMI", "price": 386.8, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PMO", "price": 132.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PRG", "price": 127.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PSA", "price": 383.25, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SFT", "price": 161.73, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "STN", "price": 173.71, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TGD", "price": 185.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TIA", "price": 136.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TRF", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TRN", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TSF", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "VXO", "price": 296.54, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "WRO", "price": 143.35, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "ZAD", "price": 216.85, "source": "ryanair"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "VNO", "price": 100.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TAT", "price": 106.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "OSL", "price": 110.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BLL", "price": 102.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LTN", "price": 191.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "KEF", "price": 205.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TKU", "price": 237.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LCA", "price": 248.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TOS", "price": 247.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "WAW", "price": 320.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "EIN", "price": 395.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TLL", "price": 130.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SVG", "price": 157.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "IST", "price": 820.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "HEL", "price": 1154.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AMS", "price": 936.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "KUT", "price": 472.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "EVN", "price": 504.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SSH", "price": 516.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AYT", "price": 571.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "RMF", "price": 608.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SAW", "price": 728.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TFS", "price": 811.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "GYD", "price": 1225.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "ORD", "price": 1763.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "EWR", "price": 1783.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "JFK", "price": 2071.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "YYZ", "price": 2188.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MIA", "price": 2278.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TAS", "price": 2391.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SHJ", "price": 2557.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "ICN", "price": 2565.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SEA", "price": 2922.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "HKT", "price": 3188.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LAX", "price": 3406.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "GOT", "price": 42.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "HAM", "price": 47.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "VNO", "price": 47.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "ARN", "price": 47.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "OSL", "price": 48.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BLL", "price": 51.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "CPH", "price": 51.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TAT", "price": 52.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MXP", "price": 52.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TKU", "price": 64.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AAR", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BGY", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BRS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "BUD", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LBA", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LPL", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "OTP", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PMO", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PRG", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "SFT", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "STN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TRF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TRN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TSF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "KRK", "price": 66.4, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MAN", "price": 69.69, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "NCL", "price": 70.79, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "PFO", "price": 72.08, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "LTN", "price": 73.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "CTA", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "NYO", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "TIA", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "MLA", "price": 75.26, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "WRO", "price": 76.98, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "WAW", "price": 174.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "KUT", "price": 414.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "AYT", "price": 433.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "EVN", "price": 548.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:08:52+00:00", "origin": "GDN", "dest": "DJE", "price": 717.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "AGP", "price": 330.9, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "ALC", "price": 268.38, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "ARN", "price": 137.16, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BCN", "price": 216.84, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BGY", "price": 123.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BHX", "price": 143.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BRI", "price": 199.19, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BRS", "price": 152.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BVA", "price": 146.9, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CAG", "price": 370.05, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CHQ", "price": 368.85, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CIA", "price": 186.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CPH", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CRL", "price": 256.3, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "DBV", "price": 243.46, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "DUB", "price": 181.43, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "EDI", "price": 204.47, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "GRO", "price": 247.84, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "LBA", "price": 199.93, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "LIS", "price": 340.72, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "LPL", "price": 161.34, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "MAN", "price": 154.79, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "MLA", "price": 189.75, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "OPO", "price": 283.26, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "PFO", "price": 213.13, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "PMI", "price": 305.54, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "PMO", "price": 204.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "SKG", "price": 265.54, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "SNN", "price": 190.29, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "STN", "price": 139.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "TGD", "price": 283.39, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "TIA", "price": 141.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "TRF", "price": 138.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "TSF", "price": 201.27, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "VLC", "price": 234.56, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "ZAD", "price": 185.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "LTN", "price": 174.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BSL", "price": 240.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "KUT", "price": 310.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "AMS", "price": 877.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "FRA", "price": 922.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "RAK", "price": 598.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "SAW", "price": 680.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "IST", "price": 755.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CAI", "price": 1417.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "JFK", "price": 2154.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "ICN", "price": 2610.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BGY", "price": 59.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BHX", "price": 63.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "MAN", "price": 63.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "STN", "price": 63.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "ARN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BRS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "BVA", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CPH", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "EDI", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "LPL", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "MLA", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "TRF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "LTN", "price": 68.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "TIA", "price": 70.79, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "CIA", "price": 78.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "KUT", "price": 167.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "IST", "price": 377.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "AYT", "price": 439.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "SAW", "price": 625.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:11:26+00:00", "origin": "POZ", "dest": "GYD", "price": 967.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "AGA", "price": 290.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "AGP", "price": 310.84, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ALC", "price": 194.75, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ARN", "price": 147.61, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ATH", "price": 244.83, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BDS", "price": 230.18, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BGY", "price": 132.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BHX", "price": 250.49, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BLQ", "price": 131.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BOH", "price": 173.37, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BOJ", "price": 327.69, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BRS", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BVA", "price": 178.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "CFU", "price": 270.11, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "CHQ", "price": 299.1, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "CIA", "price": 178.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "CRL", "price": 181.43, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "CTA", "price": 389.61, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "DBV", "price": 230.24, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "DUB", "price": 181.43, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "EDI", "price": 206.1, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "EMA", "price": 156.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "GDN", "price": 151.28, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "GLA", "price": 190.17, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "GRO", "price": 239.51, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LBA", "price": 166.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LIS", "price": 368.08, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LPL", "price": 154.79, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LTN", "price": 128.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "MAD", "price": 242.87, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "MAN", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "MLA", "price": 207.71, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "MRS", "price": 177.0, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "NAP", "price": 162.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "NCL", "price": 165.4, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "OPO", "price": 221.28, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PFO", "price": 214.19, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PMI", "price": 292.19, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PMO", "price": 179.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PSA", "price": 159.29, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PSR", "price": 177.0, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "RMI", "price": 265.54, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SNN", "price": 168.15, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SOF", "price": 141.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "STN", "price": 145.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SUF", "price": 158.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SVQ", "price": 305.4, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TGD", "price": 208.04, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TIA", "price": 141.59, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TRF", "price": 132.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TRN", "price": 135.18, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TSF", "price": 172.61, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "VLC", "price": 175.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ZAD", "price": 194.8, "source": "ryanair"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BUD", "price": 98.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "WAW", "price": 261.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "RMO", "price": 125.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BRI", "price": 236.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BCN", "price": 188.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "DTM", "price": 251.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "AMS", "price": 926.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "FRA", "price": 866.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "KUT", "price": 277.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ORY", "price": 398.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "EVN", "price": 458.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "HRG", "price": 614.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "IST", "price": 711.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "RAK", "price": 724.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LPA", "price": 725.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SID", "price": 950.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TBS", "price": 1708.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ORD", "price": 2069.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "JFK", "price": 2126.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "NQZ", "price": 2133.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "YYZ", "price": 2213.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ICN", "price": 2594.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LAX", "price": 2726.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "ARN", "price": 56.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "RMO", "price": 61.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "DTM", "price": 62.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TRF", "price": 64.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TSF", "price": 64.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BGY", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BRS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "GDN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LBA", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LPL", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "LTN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "MAN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "MRS", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "NAP", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "NCL", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PSA", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "STN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SUF", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TRN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BLQ", "price": 67.43, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BUD", "price": 70.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BOH", "price": 70.79, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SNN", "price": 70.79, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "TIA", "price": 72.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "SOF", "price": 74.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "BVA", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "PFO", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:14:03+00:00", "origin": "WRO", "dest": "KUT", "price": 363.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "AAR", "price": 247.96, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "AGP", "price": 296.9, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "AHO", "price": 290.7, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "ALC", "price": 166.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "ATH", "price": 252.27, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "BGY", "price": 124.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "BRI", "price": 239.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "CTA", "price": 132.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "DBV", "price": 222.07, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "DUB", "price": 322.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "FCO", "price": 208.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "MAN", "price": 179.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "MLA", "price": 154.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "NAP", "price": 125.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "PFO", "price": 195.19, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "REG", "price": 265.08, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "STN", "price": 154.44, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "SUF", "price": 238.23, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TIA", "price": 225.81, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TPS", "price": 252.39, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TRN", "price": 132.74, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TSF", "price": 185.94, "source": "ryanair"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "LTN", "price": 123.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "AGA", "price": 273.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "KUT", "price": 282.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "DTM", "price": 282.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "BCN", "price": 263.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "OPO", "price": 260.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "BLL", "price": 194.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "SSH", "price": 623.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "FUE", "price": 623.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TFS", "price": 653.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "RMF", "price": 740.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "SAW", "price": 887.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "IST", "price": 977.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "EVN", "price": 1065.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TBS", "price": 1113.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "HKT", "price": 3095.0, "source": "aviasales"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "BGY", "price": 59.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "STN", "price": 59.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "TRN", "price": 66.37, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "MLA", "price": 72.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "LTN", "price": 72.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "NAP", "price": 75.22, "source": "ryanair", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "WAW", "price": 124.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "KUT", "price": 148.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "AYT", "price": 170.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "SSH", "price": 284.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "SPX", "price": 344.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "SAW", "price": 384.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "EVN", "price": 437.0, "source": "aviasales", "trip": "oneway"}
+{"ts": "2026-12-30T18:16:03+00:00", "origin": "KTW", "dest": "NQZ", "price": 1111.0, "source": "aviasales", "trip": "oneway"}
